@@ -1,0 +1,16 @@
+# Arquivos compilados Java
+*.class
+out/
+target/
+build/
+
+# Configurações locais do IntelliJ IDEA
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries
+.idea/shelf
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
